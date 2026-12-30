@@ -19,3 +19,4 @@ Mettle Code is a software company that builds custom software, websites, mobile 
 
 - YouTube: [@mettlecodeofficial](https://www.youtube.com/@mettlecodeofficial)
 - Facebook: [Mettle Code](https://www.facebook.com/mettlecode)
+- Email: [mettlecode.official@gmail.com](mailto:mettlecode.official@gmail.com)
