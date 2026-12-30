@@ -1,3 +1,5 @@
+![Mettle Code: software that moves your business forward](https://raw.githubusercontent.com/mettlecode/.github/main/profile/banner.png)
+
 # Mettle Code
 
 **Software · Web · Apps · AI**
@@ -16,4 +18,4 @@ Mettle Code is a software company that builds custom software, websites, mobile 
 ## Connect
 
 - YouTube: [@mettlecodeofficial](https://www.youtube.com/@mettlecodeofficial)
-- Facebook: [Mettle Code](https://www.facebook.com/profile.php?id=61597885066433)
+- Facebook: [Mettle Code](https://www.facebook.com/mettlecode)
